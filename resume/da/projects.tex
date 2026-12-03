@@ -1,0 +1,54 @@
+\cvsection{Projects}
+\begin{cventries}
+  \cventry
+    {SQL · dbt · BigQuery · Python · Looker Studio · \href{https://github.com/Ishwor-git/ecom-profit-analysis}{GitHub} · \href{https://datastudio.google.com/reporting/21aeb5ba-4cab-402b-bf58-fbbee7e96f4b}{Dashboard}}
+    {E-commerce Profit \& Attribution Analysis}
+    {}
+    {}
+    {
+      \begin{cvitems}
+        \item {Built a pipeline on $\sim$100k real Olist orders plus a simulated cost and ad-spend layer: Python $\rightarrow$ BigQuery $\rightarrow$ 12 dbt models, with 70 passing data tests including revenue reconciliation.}
+        \item {Calculated true profit per order, product and channel after COGS, shipping, payment fees, refunds and ad spend; defined metrics including contribution margin, true vs.\ platform-reported ROAS, profit ROAS and CAC.}
+        \item {Showed how revenue and platform metrics mislead: the top-revenue category ranked 3rd in profit, a channel reporting 5.3$\times$ ROAS returned \$0.95 of margin per \$1 spent (simulated scenario), and refunds were the largest margin leak after product cost (5.3\% of sales).}
+      \end{cvitems}
+      \mbox{}
+    }
+  \cventry
+    {Python · BigQuery · dbt · Looker Studio · \href{https://github.com/Ishwor-git/Customer-Retention-and-Lifetime-Value-Analysis}{GitHub}}
+    {Customer Retention \& Lifetime Value Analysis}
+    {}
+    {}
+    {
+      \begin{cvitems}
+        \item {Analysed $\sim$1.07M transactions from a UK online retailer (Online Retail II, 2009--2011) to find which customers are valuable, where they are lost, and what drives repeat purchases.}
+        \item {Defined business metrics and logged every cleaning rule; built cohort retention, RFM segmentation and BG/NBD lifetime-value models, validated against a holdout baseline.}
+        % TODO: once finished, add a findings bullet with real numbers, e.g. 90-day repeat rate,
+        % share of revenue from top segments, \pounds{} at risk, predicted 12-month LTV.
+      \end{cvitems}
+      \mbox{}
+    }
+  \cventry
+    {Python · Research report · \href{https://github.com/Ishwor-git/ARM_for_genome}{GitHub}}
+    {Association Rule Mining on High-Dimensional Microarray Data}
+    {}
+    {}
+    {
+      \begin{cvitems}
+        \item {Mined a breast-cancer dataset of 286 samples $\times$ 22,215 gene probes; reduced features with mutual information, chi-square and t-test rankings, then mined rules with Apriori and FP-Growth.}
+        \item {Showed missing relapse rules were a class-imbalance artifact; validated rules with a permutation test.}
+      \end{cvitems}
+      \mbox{}
+    }
+  \cventry
+    {Research \& Machine Learning}
+    {Other Projects}
+    {}
+    {}
+    {
+      \begin{cvitems}
+        \item {\textbf{IsoNet}: audio-visual speech extraction; 1st place, KU Hackfeast 2025; paper accepted in JIEE. \textbf{LLM hallucination detection}: built a reasoning-step dataset; classifiers up to $\sim$80\% accuracy.}
+        \item {\textbf{Early Alzheimer's detection} from rs-fMRI with graph transformers (ongoing final-year project). \textbf{Human presence detection} on ESP32 edge devices (82\% accuracy).}
+      \end{cvitems}
+      \mbox{}
+    }
+\end{cventries}
