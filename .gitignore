@@ -1,3 +1,9 @@
 **/*.log
 **/*.out
 **/*.aux
+
+# Private contact details
+resume/private/
+
+# Compiled output
+*.pdf

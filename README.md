@@ -15,7 +15,7 @@
 
 🎓 Final-year B.E. student in **Electronics, Communication and Information Engineering** at the Institute of Engineering, Tribhuvan University (IOE Thapathali Campus). I build across the ML stack — from deep learning for **medical imaging**, **speech processing**, and **graph neural networks** to pushing inference onto resource-constrained **edge devices**.
 
-Co-author of **IsoNet** (multimodal target speech extraction), **1st-place winner at KU Hackfeast 2025**, and **President of Tensor IOE**. Always happy to talk AI, ML, and edge computing.
+Co-author of **IsoNet** (multimodal target speech extraction), **1st-place winner at KU Hackfeast 2025**, and **former President of Tensor IOE (2024)**. Always happy to talk AI, ML, and edge computing.
 
 - 🔭 Currently working on **spatiotemporal graph transformer for early Alzheimer's detection.**
 - 🌱 Learning **edge AI deployment** and **trustworthy / interpretable ML**.
@@ -59,5 +59,4 @@ Co-author of **IsoNet** (multimodal target speech extraction), **1st-place winne
 ## 🤝 Connect
 
 - 💼 LinkedIn: [@i-r-pokharel/](https://www.linkedin.com/in/i-r-pokharel/)
-- 📄 Résumé: [@ishwor](resume/resume.pdf)
 - 🌐 GitHub: [@Ishwor-git](https://github.com/Ishwor-git)
